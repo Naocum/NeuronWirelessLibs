@@ -1,6 +1,6 @@
 [submodule "libraries/Kaleidoscope"]
 	path = Kaleidoscope
-	url = git@github.com:Dygmalab/Kaleidoscope-Dygma.git
+	url = https://github.com/Naocum/Kaleidoscope-Dygma.git
 [submodule "libraries/UpgradeKeyscanner"]
 	path = UpgradeKeyscanner
 	url = git@github.com:Dygmalab/KaleidoscopePluginKeyScannerUpgrade.git
